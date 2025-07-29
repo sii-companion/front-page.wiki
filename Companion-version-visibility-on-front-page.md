@@ -1,10 +1,10 @@
 ![image](https://github.com/sii-companion/front-page/assets/11962461/95a95faa-cabc-4abb-940a-0c3c148ea9ff)
 ### Mechanism for showing latest version number
-At `companion.ac.uk:/var/www/companion.ac.uk/` there is a script `set_version.sh` which calls the GitHub API to obtain the latest release version for the [sii-companion/companion](https://github.com/sii-companion/companion) repository, and stores it in `dist/version.txt`. The script takes as its first argument a GitHub PAT token which is used to authenticate this API call.
+At `companion.ac.uk:/var/www/companion.ac.uk/` there is a script `set_version.sh` which calls the GitHub API to obtain the latest release version for the [sii-companion/companion](https://github.com/sii-companion/companion) repository, and stores it in `version.txt`. The script takes as its first argument a GitHub PAT token which is used to authenticate this API call.
 
 ![image](https://github.com/sii-companion/front-page/assets/11962461/ff58ae2e-1591-40c2-8a48-ab1ba0d126f9)
 
-A JQuery AJAX call is made in `dist/index.html` to get the `dist/version.txt` file and append the contents to the corresponding div. Note that `dist/legacy_version.txt` is just statically set to v1.0.2 (the last tagged version number from legacy)
+A JQuery AJAX call is made in `index.html` to get the `version.txt` file and append the contents to the corresponding div. Note that `legacy_version.txt` is just statically set to v1.0.2 (the last tagged version number from legacy)
 
 ![image](https://github.com/sii-companion/front-page/assets/11962461/f3cfcfd9-175b-493b-9f05-a0114c2f07c3)
 
